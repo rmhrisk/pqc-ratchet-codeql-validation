@@ -189,3 +189,5 @@ Edit `docs/index.html` in a pull request and run `bash docs/check.sh`.
 GitHub Pages serves the reviewed `docs/` tree on main. The separate
 `demo/` directory is an older snapshot and must never overwrite the published
 version. Check the domain and file digests in the Pages validation run.
+
+<!-- Isolated CodeQL fork pull-request upload validation. Not a product change. -->
